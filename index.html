@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positioning</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>CSS Positioning - ตั้งแต่พื้นฐานถึงซับซ้อน</h1>
+
+    <h2>1. Static Positioning (ค่าเริ่มต้น)</h2>
+    <hr />
+
+    <div class="demo-static">
+      <div class="static-box">Box 1</div>
+      <div class="static-box">Box 2</div>
+      <div class="static-box">Box 3</div>
+    </div>
+
+    <p><strong>คำอธิบาย</strong></p>
+    <p>
+      <strong>Static</strong> คือค่าเริ่มต้นของ position ทุกองค์ประกอบใน HTML
+      จะไม่ได้รับผลกระทบจาก top, buttom, left, right, z-index
+    </p>
+
+    <h2>2. Relative Positioning</h2>
+    <hr />
+    <div class="relative-container">
+      <div class="relative-box">Normal</div>
+      <div class="relative-box offset">Offset</div>
+      <div class="relative-box">Normal</div>
+    </div>
+    <p><strong>คำอธิบาย</strong></p>
+    <p>
+      <strong>Relative</strong>
+      ทำให้องค์ประกอบสามารถเคลื่อนไหวจากตำแหน่งเดิมได้โดยใช้ top, buttom, left,
+      right แต่ยังคงใช้พื้นที่เดิม
+    </p>
+
+    <h2>3. Absolute Positioning</h2>
+    <p><strong>คำอธิบาย</strong></p>
+    <p>
+      <strong>Absolute</strong> ดึงองค์ประกอบออกจาก document flow
+      และวางตำแหน่งโดยอ้งอิงกับ position parent หรือ viewport
+    </p>
+    <div class="demo-absolute">
+      <div class="absolute-box box1">Top<br />Left</div>
+      <div class="absolute-box box2">Center</div>
+      <div class="absolute-box box3">Buttom<br />Right</div>
+    </div>
+
+    <h2>4. Fixed Positioning</h2>
+    <p>วางองค์ประกอบ relative กับ viewport และยังคงที่เมื่อ scroll เนื้อหา</p>
+    <div class="demo-fixed">
+      <div class="fixed-content">Scrollable content...</div>
+      <div class="fixed-box">📌</div>
+    </div>
+
+    <h2>5. Sticky Positioning</h2>
+    <p><strong>คำอธิบาย</strong></p>
+    <p>
+      <strong>Sticky</strong> ผสมผสาน relative และ fixed ในการจัดตำแหน่ง
+      องค์ประกอบเป็น relative จนกว่ามันจะถูกเลื่อนออกไป และค่อย fixed
+    </p>
+    <div class="demo-sticky">
+      <div class="sticky-header">📌 Sticky Header</div>
+      <div class="sticky-item">Item 1</div>
+      <div class="sticky-item">Item 2</div>
+      <div class="sticky-item">Item 3</div>
+      <div class="sticky-item">Item 4</div>
+      <div class="sticky-item">Item 5</div>
+    </div>
+  </body>
+</html>

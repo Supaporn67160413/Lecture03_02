@@ -1,0 +1,112 @@
+.demo-static {
+  display: flex;
+}
+
+.static-box {
+  position: static;
+  width: 100px;
+  height: 100px;
+  background: #3498db;
+  margin: 10px;
+  text-align: center;
+  align-content: center;
+}
+
+.relative-container {
+  display: flex;
+}
+
+.relative-box {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 10px;
+  text-align: center;
+  align-content: center;
+}
+
+.relative-box.offset {
+  top: 10px;
+  left: 15px;
+  background: #f39;
+}
+
+.demo-absolute {
+  position: relative;
+  height: 300px;
+  width: 100%;
+  margin-right: 10px;
+  border: 1px solid;
+}
+
+.absolute-box {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-color: #3498db;
+  text-align: center;
+  align-content: center;
+}
+
+.box1 {
+  top: 10px;
+  left: 10px;
+}
+
+.box2 {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.box3 {
+  bottom: 10px;
+  right: 10px;
+}
+
+.demo-fixed {
+  height: 400px;
+  overflow-y: scroll;
+}
+
+.fixed-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  z-index: 100;
+  background-color: #3498db;
+  align-content: center;
+  text-align: center;
+  border-radius: 50%;
+}
+
+.demo-sticky {
+  background: #f8f9fa;
+  height: 250px;
+  overflow-y: scroll;
+  margin: 16px 0;
+  border: 2px solid #dee2e6;
+  border-radius: 4px;
+}
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background: #3498db;
+  color: white;
+  padding: 15px;
+  z-index: 10;
+  border-bottom: 2px solid #2980b9;
+}
+
+.sticky-item {
+  padding: 15px;
+  background: white;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.sticky-item:nth-child(odd) {
+  background: #f5f5f5;
+}
